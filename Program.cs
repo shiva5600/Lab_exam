@@ -1,60 +1,68 @@
-﻿namespace lab_assement
+﻿namespace LabAssessment
 {
     internal class Program
     {
         static void Main(string[] args)
-            
         {
-            string itemName="";
-            double itemPrice=0;
-            double totalPrice=0;
-            int itemQuantity=0;
-            double totalAmount=0;
-            int count = 0;
+            string productName = "";
+            double productPrice = 0;
+            double productTotal = 0;
+            int productQuantity = 0;
+            double grandTotal = 0;
+            int itemCounter = 0;
+
             Console.WriteLine("Enter your name:");
-            string name = Console.ReadLine();
+            string customerName = Console.ReadLine();
+
             Console.WriteLine("Number of items:");
-            int n=Int32.Parse(Console.ReadLine());
-            for (int i = 0; i < n; i++) {
-                Console.WriteLine("Enter item name:");
-                 itemName = Console.ReadLine();
-                Console.WriteLine("Enter item price:");
-                itemPrice = Double.Parse(Console.ReadLine());
-                Console.WriteLine("Enter item quantity:");
-                itemQuantity = Int32.Parse(Console.ReadLine());
-                totalPrice = itemPrice * itemQuantity;
-                Console.WriteLine($"Item {count}: {itemName}, Price: {itemPrice}, Quantity: {itemQuantity}, Total: {totalPrice}");
-                count++;
-                totalAmount += totalPrice;
+            int numberOfItems = Int32.Parse(Console.ReadLine());
+
+            for (int i = 0; i < numberOfItems; i++)
+            {
+                Console.WriteLine("Enter product name:");
+                productName = Console.ReadLine();
+
+                Console.WriteLine("Enter product price:");
+                productPrice = Double.Parse(Console.ReadLine());
+
+                Console.WriteLine("Enter product quantity:");
+                productQuantity = Int32.Parse(Console.ReadLine());
+
+                productTotal = productPrice * productQuantity;
+
+                Console.WriteLine($"Item {itemCounter}: {productName}, Price: {productPrice}, Quantity: {productQuantity}, Total: {productTotal}");
+
+                itemCounter++;
+                grandTotal += productTotal;
             }
-            Console.WriteLine($"Total Amount before discount: {totalAmount}");
-            Console.WriteLine("Seasonal Discount 10%: 1");
-            Console.WriteLine("Volume Discount 15%: 2");
-            Console.WriteLine("Coupon Discount 20%: 3");
+
+            Console.WriteLine($"Total Amount before discount: {grandTotal}");
+            Console.WriteLine("Seasonal Discount 40%: 1");
+            Console.WriteLine("Volume Discount 29%: 2");
+            Console.WriteLine("Coupon Discount 60%: 3");
             Console.WriteLine("Type of discount:");
-            int discount=Int32.Parse(Console.ReadLine());
-             
-            //for (int i = 0; i < n; i++) {
-            //    totalAmount += itemPrice * itemQuantity;
-            //}
-            switch (discount) {
+            int discountChoice = Int32.Parse(Console.ReadLine());
+
+            switch (discountChoice)
+            {
                 case 1:
-                    totalAmount *= 0.9;
+                    grandTotal *= 0.6;  // 40% off
                     break;
                 case 2:
-                    totalAmount *= 0.85;
+                    grandTotal *= 0.71; // 29% off
                     break;
                 case 3:
-                    totalAmount *= 0.80;
+                    grandTotal *= 0.40; // 60% off
                     break;
                 default:
                     Console.WriteLine("Invalid discount type.");
                     break;
             }
+
             Console.WriteLine("--------------------------------------**-----------------------------------");
-            Console.WriteLine($"bill Id:{count}");
-            Console.WriteLine($"bill To:{name}");
-            Console.WriteLine($"Total Amount Bill: {totalAmount}");
+            Console.WriteLine($"Bill Id: {itemCounter}");
+            Console.WriteLine($"Bill To: {customerName}");
+            Console.WriteLine($"Total Amount Bill: {grandTotal}");
         }
     }
 }
