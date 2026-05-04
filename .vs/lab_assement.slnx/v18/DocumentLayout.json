@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\srest\\source\\repos\\lab_assement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|c:\\users\\srest\\source\\repos\\lab_assement\\modal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|solutionrelative:modal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|c:\\users\\srest\\source\\repos\\lab_assement\\modal\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|solutionrelative:modal\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|c:\\users\\srest\\source\\repos\\lab_assement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE68D031-A3DA-41DF-BBF4-104552252724}|lab_assement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\srest\\source\\repos\\lab_assement\\modal\\Item.cs",
+              "RelativeDocumentMoniker": "modal\\Item.cs",
+              "ToolTip": "C:\\Users\\srest\\source\\repos\\lab_assement\\modal\\Item.cs",
+              "RelativeToolTip": "modal\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:17:21.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\srest\\source\\repos\\lab_assement\\modal\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "modal\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\srest\\source\\repos\\lab_assement\\modal\\AppDbContext.cs",
+              "RelativeToolTip": "modal\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T03:13:39.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\srest\\source\\repos\\lab_assement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\srest\\source\\repos\\lab_assement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T02:38:11.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

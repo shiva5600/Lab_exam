@@ -1,0 +1,14 @@
+C:\Users\srest\source\repos\lab_assement\bin\Debug\net8.0\lab_assement.exe
+C:\Users\srest\source\repos\lab_assement\bin\Debug\net8.0\lab_assement.deps.json
+C:\Users\srest\source\repos\lab_assement\bin\Debug\net8.0\lab_assement.runtimeconfig.json
+C:\Users\srest\source\repos\lab_assement\bin\Debug\net8.0\lab_assement.dll
+C:\Users\srest\source\repos\lab_assement\bin\Debug\net8.0\lab_assement.pdb
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.AssemblyInfoInputs.cache
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.AssemblyInfo.cs
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.csproj.CoreCompileInputs.cache
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.dll
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\refint\lab_assement.dll
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.pdb
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\lab_assement.genruntimeconfig.cache
+C:\Users\srest\source\repos\lab_assement\obj\Debug\net8.0\ref\lab_assement.dll
